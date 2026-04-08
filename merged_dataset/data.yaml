@@ -1,0 +1,14 @@
+path: D:\Projects\Object detector\merged_dataset
+train: images/train
+val: images/val
+names:
+  0: pen
+  1: cell phone
+  2: laptop
+  3: keyboard
+  4: mouse
+  5: bottle
+  6: cup
+  7: backpack
+  8: remote
+  9: scissors

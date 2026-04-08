@@ -1,0 +1,61 @@
+
+---
+
+# `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+myenv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Model weights
+*.pt
+*.onnx
+*.engine
+
+# Training outputs
+runs/
+results/
+wandb/
+
+# Dataset cache
+*.cache
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Large dataset folders
+data_sources/coco_raw/images/
+data_sources/coco_raw/labels/
+data_sources/roboflow_raw/train/images/
+data_sources/roboflow_raw/train/labels/
+data_sources/roboflow_raw/valid/images/
+data_sources/roboflow_raw/valid/labels/
+data_sources/roboflow_raw/test/images/
+data_sources/roboflow_raw/test/labels/
+merged_dataset/images/
+merged_dataset/labels/
+
+# Optional: keep yaml files tracked
+# !data_sources/roboflow_raw/data.yaml
+# !merged_dataset/data.yaml

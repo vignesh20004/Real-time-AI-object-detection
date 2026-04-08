@@ -1,0 +1,11 @@
+ultralytics
+opencv-python
+streamlit
+numpy
+torch
+torchvision
+torchaudio
+pyyaml
+pandas
+matplotlib
+tqdm
